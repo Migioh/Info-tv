@@ -10,10 +10,10 @@
 var ASETUKSET = {
   taloyhtio: "Taloyhtiön nimi",
   paikkakunta: "Helsinki",
-  lat: 60.17,               // sään sijainti (leveysaste)
-  lon: 24.94,               // (pituusaste)
+  lat: 60.217,              // sään sijainti (leveysaste)
+  lon: 24.965,              // (pituusaste)
   sekuntiaPerTiedote: 15,
-  pysakkinaytto: "",        // pysäkkinäytön osoite lainausmerkkien väliin, tai tyhjä
+  pysakkinaytto: "https://omatnaytot.hsl.fi/view?cont=KqhJohjbaod25w-mucmpWQ==",        // pysäkkinäytön osoite lainausmerkkien väliin, tai tyhjä
   sekuntiaPysakkinaytto: 25,
   qrKoodi: true             // false = ei QR-koodia näytölle
 };
@@ -43,6 +43,7 @@ iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;background
 main>.qr{display:none}
 #lista,#linkki{display:none}
 [hidden]{display:none!important}
+html:not(.puhelin) #pysakki[hidden]{display:block!important;visibility:hidden}
 @media (orientation:portrait){
  body{flex-direction:column-reverse}
  aside{width:100%;flex-direction:row;align-items:flex-end;padding:5vmin 6vmin}
