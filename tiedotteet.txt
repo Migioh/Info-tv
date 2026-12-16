@@ -1,0 +1,18 @@
+# OHJE: Erota tiedotteet toisistaan rivillä, jossa on ---
+# Ensimmäinen rivi on otsikko, loput tekstiä.
+# Vapaaehtoiset rivit: "Alkaa: 1.1.2027", "Voimassa: 31.1.2027", "Tärkeä: kyllä"
+# Vanhentunut tiedote poistuu näytöltä itsestään. #-alkuiset rivit eivät näy.
+# Sivu on julkinen: älä kirjoita nimiä, ovikoodeja tai muita henkilötietoja.
+
+Esimerkki: vesikatko
+Tärkeä: kyllä
+Vesi on poikki torstaina klo 9–12 putkihuollon vuoksi.
+Laske juomavettä talteen etukäteen.
+---
+Esimerkki: pihatalkoot
+Talkoot pidetään lauantaina klo 11 alkaen.
+Välineet löytyvät pyörävarastosta. Lopuksi kahvit ja makkarat.
+---
+Esimerkki: hiljaisuus
+Talossa on hiljaista klo 22–7.
+Kiitos, että huomioit naapurit.
